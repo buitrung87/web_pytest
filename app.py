@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello from Flask + Docker + GitHub Actions CI/CD!"
+    return "Hello from Flask + Docker + GitHub Actions CI/CD!. Welcome bvtrung"
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
